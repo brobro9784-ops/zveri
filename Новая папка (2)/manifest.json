@@ -1,8 +1,0 @@
-{
-  "name": "Зверьки",
-  "short_name": "Зверьки",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#140d0e",
-  "theme_color": "#140d0e"
-}
